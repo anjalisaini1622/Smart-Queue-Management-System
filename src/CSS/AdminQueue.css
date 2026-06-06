@@ -1,0 +1,390 @@
+.queue-page {
+  padding: 12px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: pageFade 0.9s ease-in-out;
+  margin: 0 auto;
+}
+
+.queue-page h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 35px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 7);
+}
+
+.top-section {
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.top-section .card:first-child {
+  height: 120px;
+  align-items: flex-start;
+
+}
+
+.top-section .card:first-child button {
+  align-self: flex-start;
+}
+
+.top-section .card:not(:first-child) {
+  position: relative;
+  top: 12px;
+}
+
+.top-section .card:first-child h1 {
+  font-size: 22px;
+}
+
+.top-section .card:first-child p {
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.bottom-section {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  width: 100%;
+  min-height: 0;
+}
+
+.card {
+  width: 90%;
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 16);
+  text-align: center;
+  transition: all 0.25s ease;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin: 0;
+  opacity: 0.8;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.card h1 {
+  font-size: 20px;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.card p {
+  font-size: 20px;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.card:first-child {
+  border: 1px solid rgba(74, 222, 128, 0.7);
+  box-shadow: 0 0 20px rgba(74, 222, 128, 16);
+}
+
+
+.card button {
+  margin-top: 4px;
+  min-width: 120px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.5);
+  color: white;
+  width: fit-content;
+  align-self: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: navy;
+  font-size: 15px;
+}
+
+.card button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.queue-table {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px;
+  height: 80%;
+  overflow-y: auto;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 16);
+}
+
+.queue-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.queue-table th {
+  background-color: #1e3c72;
+  padding: 8px;
+  position: sticky;
+  top: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: lightskyblue;
+  font-size: 20px;
+}
+
+.queue-table td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 20px;
+  color: lightgray;
+}
+
+.queue-table tbody tr:hover td {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  transition: 0.25s ease;
+}
+
+.active-row {
+  background: rgba(74, 222, 128, 0.25);
+}
+
+.chart-card {
+  height: 80%;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 16);
+}
+
+.chart-card h3 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 20px;
+  color: lavender;
+}
+
+.chart-container {
+  flex: 1;
+  width: 100%;
+  height: 220px;
+}
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  color: #1e3c72;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+@media (max-width: 900px) {
+  .top-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .right-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+.queue-bottom-btn {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.queue-bottom-btn button {
+  width: fit-content;
+  min-width: 110px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 5);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: 0.25s;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 20px;
+  color: navy;
+}
+
+.queue-bottom-btn button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .queue-page {
+    padding: 10px;
+    min-height: 100vh;
+    box-sizing: border-box;
+  }
+
+  .queue-page h2 {
+    font-size: 24px;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .top-section {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .top-section .card:first-child,
+  .top-section .card:not(:first-child) {
+    top: 0;
+    height: auto;
+  }
+
+  .bottom-section {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .card {
+    width: 100%;
+    height: auto;
+    padding: 14px 12px;
+    box-sizing: border-box;
+  }
+
+  .card h1 {
+    font-size: 20px;
+  }
+
+  .card h3 {
+    font-size: 17px;
+  }
+
+  .card p {
+    font-size: 16px;
+  }
+
+  .card button {
+    width: 100%;
+    min-width: auto;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .queue-table {
+    width: 100%;
+    overflow-x: auto;
+    height: auto;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .queue-table table {
+    min-width: 700px;
+  }
+
+  .queue-table th,
+  .queue-table td {
+    font-size: 14px;
+    padding: 8px;
+    white-space: nowrap;
+  }
+
+  .queue-table th {
+    font-size: 15px;
+  }
+
+  .chart-card {
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  .chart-card h3 {
+    font-size: 18px;
+  }
+
+  .chart-container {
+    height: 220px;
+    min-height: 220px;
+  }
+
+  .toast {
+    top: 12px;
+    right: 12px;
+    left: 12px;
+    font-size: 14px;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .queue-bottom-btn {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .queue-bottom-btn button {
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+  }
+}

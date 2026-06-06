@@ -1,0 +1,404 @@
+.admin-bookings {
+  padding: 20px;
+  background: #f5f7fa;
+  min-height: 94vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  margin: auto;
+}
+
+.admin-bookings h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 30px;
+  color: white;
+  margin-bottom: 15px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 30px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 7);
+}
+
+.table-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 16);
+}
+
+.table-container:hover {
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.15);
+}
+
+.admin-bookings table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-bookings th {
+  background-color: #1e3c72;
+  color: white;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+  text-align: center;
+  vertical-align: middle;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 17px;
+  color: lightblue;
+}
+
+.admin-bookings td {
+  color: white;
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  text-align: center;
+  vertical-align: middle;
+  word-break: break-word;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 17px;
+  color: lightblue;
+}
+
+.admin-bookings tr:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.status.waiting {
+  color: #ffcc00;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+}
+
+.status.approved {
+  color: #4fc3f7;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+}
+
+.status.completed {
+  color: #4caf50;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  border-left: none;
+}
+
+.status.cancelled {
+  color: #ff5252;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+}
+
+.status.running {
+  color: navy;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+}
+
+td button {
+  margin-right: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+td button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ccc;
+  border-top: 2px solid #1e3c72;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.toast-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.toast-box {
+  background: white;
+  color: #1e3c72;
+  padding: 20px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.back-btn {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.back-btn:hover {
+  opacity: 0.9;
+}
+
+.queue-btn {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.queue-btn:hover {
+  opacity: 0.9;
+}
+
+.back-btn,
+.queue-btn {
+  border: none;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.back-btn:hover,
+.queue-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.top-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  margin-top: 30px;
+  justify-content: flex-start;
+}
+
+.top-controls button {
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 5);
+  background: rgba(255, 255, 255, 0.15);
+  color: lightskyblue;
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  transition: 0.25s;
+}
+
+.top-controls button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.top-controls select {
+  min-width: 120px;
+  padding: 0 8px;
+  border-radius: 6px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 20px;
+  border: 1px solid rgba(255, 255, 255, 5);
+  background: rgba(255, 255, 255, 0.15);
+  color: lightskyblue;
+  backdrop-filter: blur(10px);
+}
+
+.top-controls input {
+  min-width: 180px;
+  padding: 0 10px;
+  border-radius: 6px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 20px;
+  border: 1px solid rgba(255, 255, 255, 5);
+  background: rgba(255, 255, 255, 0.15);
+  color: lightskyblue;
+  backdrop-filter: blur(10px);
+}
+
+.top-controls input::placeholder {
+  color: lightskyblue;
+  opacity: 1;
+}
+
+.top-controls>* {
+  height: 36px;
+}
+
+.queue-btn svg,
+.back-btn svg {
+  display: flex;
+  align-items: center;
+}
+
+.top-controls .queue-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 36px !important;
+  padding: 0 10px !important;
+  margin: 0 !important;
+}
+
+.top-controls .back-btn {
+  position: relative;
+  top: -2px;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .admin-bookings {
+    padding: 12px;
+  }
+
+  .admin-bookings h2 {
+    font-size: 24px;
+    margin-top: 18px;
+    text-align: center;
+    flex-wrap: wrap;
+  }
+
+  .top-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .top-controls>* {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .top-controls button,
+  .top-controls input,
+  .top-controls select {
+    width: 100%;
+    font-size: 16px;
+    height: 42px;
+  }
+
+  .top-controls .back-btn,
+  .top-controls .queue-btn {
+    top: 0;
+    justify-content: center;
+  }
+
+  .table-container {
+    padding: 10px;
+    overflow-x: auto;
+    max-height: 70vh;
+  }
+
+  .admin-bookings table {
+    min-width: 900px;
+  }
+
+  .admin-bookings th,
+  .admin-bookings td {
+    padding: 8px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .admin-bookings th {
+    font-size: 15px;
+  }
+
+  .status.waiting,
+  .status.approved,
+  .status.completed,
+  .status.cancelled,
+  .status.running {
+    font-size: 15px;
+  }
+
+  td button {
+    padding: 6px 8px;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .toast-box {
+    width: 85%;
+    padding: 18px;
+    text-align: center;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+
+  .spinner {
+    width: 12px;
+    height: 12px;
+  }
+}

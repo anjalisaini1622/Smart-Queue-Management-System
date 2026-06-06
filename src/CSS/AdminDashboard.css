@@ -1,0 +1,360 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial;
+}
+
+.admin-sidebar li {
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  gap: 10px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  border: 2px solid wheat;
+  width: 220px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 16);
+  align-items: center;
+  box-sizing: border-box;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  background: #1e3c72;
+  color: white;
+
+}
+
+.admin-sidebar h2 {
+  margin-bottom: 14px;
+  text-align: center;
+  color: white;
+  padding: 15px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 40px;
+}
+
+.admin-sidebar hr {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 25px;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+  padding-right: 10px;
+}
+
+.admin-sidebar li {
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  gap: 10px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  border: 2px solid wheat;
+  width: 220px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 16);
+}
+
+.admin-sidebar li:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: scale(1.02);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.8);
+}
+
+.main-content {
+  flex: 1;
+  padding: 6px;
+  background: #f5f7fa;
+}
+
+.main-content h1 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: navy;
+  font-size: 30px;
+}
+
+.dashboard-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 38px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+/* .cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 5px 15px rgba(0,0,0,16);
+} */
+
+
+.chart-box {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  border: 3px solid navy;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 16);
+}
+
+.chart-box h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: navy;
+  font-size: 22px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #1e3c72;
+  color: white;
+}
+
+.table-section {
+  background: white;
+  padding: 12px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 16);
+  border: 3px solid navy;
+  max-width: 100%;
+  height: 200px;
+  overflow-y: auto;
+  height: 200px;
+  overflow-x: auto;
+  position: relative;
+
+
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 3;
+  position: sticky;
+  padding-bottom: 2px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: navy;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 18px;
+  color: #1e3c72;
+
+}
+
+.table-header button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #1e3c72;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.table-header button:hover {
+  background: #2a5298;
+}
+
+.admin-table tr:hover {
+  background: #f1f5ff;
+  transition: 0.2s;
+}
+
+.table-section h3 {
+  margin-bottom: 8px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.admin-table thead th {
+  position: sticky;
+  top: 45px;
+  z-index: 10;
+  background: #1e3c72;
+  color: white;
+}
+
+.icon {
+  font-size: 16px;
+}
+
+.admin-table td {
+  color: #333;
+  background: white;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.service-chart-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e3c72;
+
+  margin-bottom: 22px;
+}
+
+
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .admin-container {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    padding: 14px 10px;
+    box-sizing: border-box;
+  }
+
+  .admin-sidebar h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .admin-sidebar hr {
+    margin-bottom: 16px;
+  }
+
+  .admin-sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-right: 0;
+  }
+
+  .admin-sidebar li {
+    width: 100%;
+    font-size: 15px;
+    padding: 12px;
+    margin-bottom: 0;
+    box-sizing: border-box;
+  }
+
+  .main-content {
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .main-content h1 {
+    font-size: 24px;
+  }
+
+  .dashboard-title {
+    font-size: 26px;
+    gap: 8px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+
+  .chart-box {
+    padding: 10px;
+    overflow-x: auto;
+  }
+
+  .chart-box h3 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .table-section {
+    padding: 10px;
+    border-radius: 14px;
+    overflow-x: auto;
+    height: auto;
+    max-height: 320px;
+  }
+
+  .table-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding-bottom: 8px;
+  }
+
+  .section-title {
+    font-size: 16px;
+  }
+
+  .table-header button {
+    width: 100%;
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  table {
+    min-width: 700px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .admin-table thead th {
+    top: 0;
+  }
+
+  .service-chart-title {
+    font-size: 18px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+
+  .icon {
+    font-size: 14px;
+  }
+}

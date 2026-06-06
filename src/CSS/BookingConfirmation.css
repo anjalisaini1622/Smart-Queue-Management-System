@@ -1,0 +1,362 @@
+.confirm-page {
+  min-height: 100vh;
+  /* ✅ allow content to grow */
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  /* ✅ important */
+  position: relative;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: Arial, sans-serif;
+  padding-top: 80px;
+  padding: 12px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.confirm-box {
+  width: 75%;
+  max-width: 850px;
+  padding: 20px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 14);
+  text-align: center;
+  color: white;
+  animation: floatUp 0.6s ease;
+  display: flex;
+  flex-direction: column;
+  border: 3px solid wheat;
+}
+
+.confirm-title {
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+.confirm-text {
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.booking-id {
+  margin-bottom: 14px;
+  font-size: 17px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.booking-id span {
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.booking-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.booking-details div {
+  text-align: left;
+}
+
+.booking-details span {
+  font-size: 18px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: skyblue;
+  font-weight: 600;
+}
+
+.booking-details p {
+  background: rgba(255, 255, 255, 0.9);
+  color: #222;
+  padding: 7px;
+  border-radius: 6px;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.note {
+  margin-top: 18px;
+  font-size: 17px;
+  opacity: 0.9;
+}
+
+.download-btn {
+  margin-top: 16px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #ffd700;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.download-btn:hover {
+  background: #ffcc00;
+  transform: scale(1.05);
+}
+
+.status-btn {
+  margin-top: 8px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #ffd700;
+  color: black;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.status-btn:hover {
+  transform: scale(1.05);
+}
+
+.multi-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  width: 100%;
+  padding: 20px;
+  overflow-y: auto;
+  margin-top: 55px;
+}
+
+.center-page {
+  align-items: center !important;
+}
+
+.cancel-btn {
+  margin-top: 8px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 10px;
+  background: darkred;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.cancel-btn:hover {
+  background: #e60000;
+  transform: scale(1.05);
+}
+
+.success-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  /* dark overlay */
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.success-popup {
+  background: white;
+  color: #222;
+  padding: 35px 50px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  animation: popUp 0.3s ease;
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  background: #28a745;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  margin: 0 auto 15px auto;
+}
+
+.success-popup h2 {
+  margin-bottom: 10px;
+  color: #28a745;
+}
+
+.success-popup p {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.dashboard-top-btn {
+  position: absolute;
+  width: 100%;
+  max-width: 200px;
+  top: 20px;
+  right: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px;
+  border: 2px solid wheat;
+  border-radius: 14px;
+  background: rgba(8, 20, 45, 0.88);
+  color: white;
+  font-size: 18px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard-top-btn:hover {
+  background: rgba(8, 20, 45, 0.84);
+  transform: translateY(-2px);
+}
+
+@keyframes popUp {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes floatUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .confirm-page {
+    padding: 80px 10px 20px;
+    align-items: flex-start;
+  }
+
+  .confirm-box {
+    width: 100%;
+    overflow-x: hidden;
+    max-width: 100%;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+
+  .confirm-title {
+    font-size: 22px;
+  }
+
+  .confirm-text {
+    font-size: 14px;
+  }
+
+  .booking-id {
+    font-size: 15px;
+  }
+
+  .booking-details {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .booking-details span {
+    font-size: 16px;
+  }
+
+  .booking-details p {
+    font-size: 14px;
+  }
+
+  .note {
+    font-size: 15px;
+  }
+
+  .download-btn,
+  .status-btn,
+  .cancel-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .download-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+
+  .multi-cards {
+    grid-template-columns: 1fr;
+    padding: 10px;
+    margin-top: 70px;
+  }
+
+  .dashboard-top-btn {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    width: auto;
+    max-width: none;
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 12px;
+    z-index: 1000;
+  }
+
+  .success-popup {
+    width: 90%;
+    padding: 25px 20px;
+    box-sizing: border-box;
+  }
+
+  .success-popup h2 {
+    font-size: 22px;
+  }
+
+  .success-popup p {
+    font-size: 14px;
+  }
+
+  .success-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 26px;
+  }
+}

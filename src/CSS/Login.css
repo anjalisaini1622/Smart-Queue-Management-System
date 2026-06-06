@@ -1,0 +1,200 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+.login-box {
+  width: 850px;
+  max-width: 90%;
+  padding: 30px 35px;
+  border-radius: 28px;
+  background: rgba(8, 20, 45, 0.55);
+  border: 3px solid lightblue;
+  backdrop-filter: blur(15px);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 20),
+    inset 0 0 20px rgba(255, 255, 255, 10);
+}
+
+.login-title {
+  text-align: center;
+  color: lightblue;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 4);
+  font-size: 39px;
+  margin-bottom: 38px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  letter-spacing: 1px;
+}
+
+.login-input {
+  width: 100%;
+  text-align: center;
+  padding: 16px;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  border: 1px solid lightblue;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 18px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+  box-sizing: border-box;
+}
+
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: #93c5fd;
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(147, 197, 253, 10);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  border: none;
+  border-radius: 14px;
+  background: rgba(8, 20, 45, 0.55);
+  color: white;
+  font-size: 19px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 8px;
+}
+
+.login-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 5);
+}
+
+.login-text {
+  margin-top: 28px;
+  text-align: center;
+  color: lightblue;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 19px;
+}
+
+.login-text a {
+  color: #93c5fd;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+.login-success-modal {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  width: 400px;
+  padding: 35px;
+  border-radius: 22px;
+  background: rgba(8, 20, 45, 0.55);
+  border: 2px solid lightblue;
+  backdrop-filter: blur(15px);
+  text-align: center;
+  color: white;
+  animation: popup 0.3s ease;
+}
+
+.success-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid white;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+  display: inline-block;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes popup {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .login-box {
+    width: 90%;
+    padding: 25px 20px;
+    border-radius: 22px;
+  }
+
+  .login-title {
+    font-size: 28px;
+    margin-bottom: 22px;
+  }
+
+  .login-input {
+    padding: 13px;
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .login-btn {
+    padding: 13px;
+    font-size: 14px;
+  }
+
+  .login-text {
+    font-size: 15px;
+  }
+
+  .login-success-modal {
+    width: 90%;
+    padding: 22px 18px;
+    box-sizing: border-box;
+  }
+
+  .login-success-modal h2 {
+    font-size: 22px;
+  }
+
+  .login-success-modal p {
+    font-size: 14px;
+  }
+
+  .success-icon {
+    font-size: 32px;
+  }
+}
